@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="qL665Hhj4ycoKvF9PG4Yx9t7mPe27_LpZlIrlmewFg8" />
+<meta name="google-site-verification" content="CNKzJ9-4nERzVBrMk-gWoMl9pxQzbdMkz-ksToL3U0k" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>高校化学デュエルAP｜ブラウザで遊べる化学カードゲーム</title>
+<meta name="description" content="高校化学デュエルAPは、ベンゼン環に官能基を付け、化学反応で高分子を作って得点を競うブラウザゲーム。NPC戦、同じ端末での対面対戦、フレンドとのオンライン対戦が遊べます。">
+<link rel="canonical" href="https://nekeme.github.io/chemistry-duel-ap/">
+<link rel="stylesheet" href="./assets/game.css">
+<meta property="og:site_name" content="高校化学デュエルAp">
+<link rel="icon" href="./favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48 96x96">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "高校化学デュエルAp",
+  "alternateName": [
+    "High School Chemistry Duel AP"
+  ],
+  "url": "https://nekeme.github.io/chemistry-duel-ap/"
+}
+</script>
+<meta name="google-site-verification" content="a8FFuJj5FhupmsgRD7xdFn27r8tL5ShcmXNblDkFIa8" />
+</head>
+<body class="pop-theme">
+<div id="title-modal" class="overlay show" role="dialog" aria-modal="true" aria-labelledby="title-heading">
+  <div class="home-shell">
+    <header class="home-bar">
+      <span class="home-wordmark"><span class="pop-brand-icon" aria-hidden="true">⌬</span> 高校化学デュエルAP</span>
+      <nav aria-label="ホーム内の移動"><button type="button" aria-haspopup="dialog" aria-controls="home-rules-dialog">遊び方</button><button type="button" aria-haspopup="dialog" aria-controls="home-photos-dialog">写真図鑑</button></nav>
+      <label id="language-bar"><span aria-hidden="true">◎</span><span id="game-language-label">言語設定 / Language</span><span aria-hidden="true">▾</span><select id="game-language" aria-label="言語設定 / Language"></select></label>
+    </header>
+    <section class="home-hero" aria-labelledby="title-heading">
+      <div class="home-intro">
+        <p class="game-meta">2〜4人対戦　／　高校化学</p>
+        <p class="pop-eyebrow" translate="no">CHEMISTRY CARD BATTLE</p>
+        <h1 id="title-heading"><span class="pop-title-small">高校化学</span><br><span class="pop-title-main">デュエル<span class="pop-title-ap" translate="no">AP</span></span></h1>
+        <p>化合物を作って、得点を競う。</p>
+        <button id="title-start" class="big-primary" type="button">対戦設定へ</button>
+        <div class="pop-play-modes" aria-label="遊べる対戦モード"><span>NPC対戦</span><span>対面対戦</span><span>オンライン</span></div>
+      </div>
+      <figure class="home-cover home-logo pop-card-stage">
+        <div class="pop-orbit" aria-hidden="true"></div>
+        <div class="pop-spark pop-spark-one" aria-hidden="true">✦</div>
+        <div class="pop-spark pop-spark-two" aria-hidden="true">✦</div>
+        <div class="pop-card pop-card-blue" aria-hidden="true"><span>官能基</span><strong>−OH</strong><small translate="no">FUNCTIONAL GROUP</small></div>
+        <div class="pop-card pop-card-yellow" aria-hidden="true"><span>反応</span><strong>⌬</strong><small translate="no">REACTION</small></div>
+        <div class="pop-logo-card"><span class="pop-card-label" translate="no">LET’S PLAY CHEMISTRY!</span><img src="./favicon.webp" width="1254" height="1254" alt="ベンゼン環の中にApと書かれたゲームロゴ"><span class="pop-card-caption" translate="no">AROMATICS × POLYMERS</span></div>
+        <span class="pop-stage-sticker" translate="no" aria-hidden="true">MAKE A REACTION!</span>
+      </figure>
+    </section>
+    <dialog class="home-reader" id="home-rules-dialog" aria-labelledby="home-rules-title"><form method="dialog"><button autofocus>閉じる</button></form>
+    <section class="home-section" id="home-rules" tabindex="-1" aria-labelledby="home-rules-title">
+      <h2 id="home-rules-title">ゲームの遊び方</h2>
+      <p>ビニル系の例：ポリスチレンの作り方</p>
+      <div class="home-path">
+        <article><div class="path-art"><div class="example-ring"><img src="./media/photos/benzene.svg" width="63" height="63" alt="ベンゼンの構造図"><span>ベンゼン</span></div> <b>＋</b><span class="example-card">官能基<strong>エチル基</strong>–C₂H₅</span></div><h3>エチルベンゼンを作る</h3><p>空の環に「エチル基」を使い、次に「脱水素」か「ビニル基」でスチレンに変えよう。</p></article>
+        <article><div class="path-art"><div class="example-ring"><svg viewBox="0 0 88 72" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><path d="M34 17l18 10v21L34 58 16 48V27z"/><circle cx="34" cy="37.5" r="12"/></g><path d="M52 27l12-8" fill="none" stroke="currentColor" stroke-width="2"/><text x="45" y="14" font-size="10" fill="currentColor">CH=CH₂</text></svg><span>スチレン</span></div> <b>＋</b> <div class="example-ring"><svg viewBox="0 0 88 72" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.6"><path d="M34 17l18 10v21L34 58 16 48V27z"/><circle cx="34" cy="37.5" r="12"/></g><path d="M52 27l12-8" fill="none" stroke="currentColor" stroke-width="2"/><text x="45" y="14" font-size="10" fill="currentColor">CH=CH₂</text></svg><span>スチレン</span></div></div><h3>別の環でも合成する</h3><p>「＋新しい環」でも同じ経路をたどり、スチレンを2枠そろえよう。</p></article>
+        <article><div class="path-art"><span class="example-card rx">反応<strong>スチレンの重合</strong></span><b>→</b><span class="example-product">ポリスチレン</span></div><h3>反応させて得点する</h3><p>「スチレンの重合」を選んで、どちらかのスチレンをタップ。2枠がポリスチレン1枠にまとまり、55点になるよ。</p></article>
+      </div>
+      <p class="diagram-credit">ベンゼンの図　<a href="https://commons.wikimedia.org/wiki/File:Benzen.svg" target="_blank" rel="noopener">Arrowsmaster · Public domain</a>（縮小表示用に線幅を調整）</p>
+      <details open><summary>自分のターンは何をする？</summary><p>最初の手札は官能基3枚と反応系2枚。先攻もターンのはじめにカードを引くよ。手札から官能基を最大2枚、反応・妨害を合わせて最大2枚使える。手札を使い切る必要はなく、「ターン終了」で次の人に交代できるよ。</p></details>
+      <details><summary>対戦モードとドラフトの選び方</summary><p>Ver.4.0ではA〜Hから異なる3系統を選ぶ。各30枚と共通妨害10枚で1人100枚。オンラインでは30秒後に未選択分を自動補完。</p></details>
+      <details><summary>勝敗はどう決まる？</summary><p>盤面にある化合物の得点と、すでに確定した得点を合計するよ。決めたラウンドが終わるか山札切れになると集計し、合計が並んだときは確定点で比べるよ。</p></details>
+    </section>
+    </dialog>
+    <dialog class="home-reader" id="home-photos-dialog" aria-labelledby="home-photos-title"><form method="dialog"><button autofocus>閉じる</button></form>
+    <section class="home-section" id="home-photos" tabindex="-1" aria-labelledby="home-photos-title">
+      <h2 id="home-photos-title">写真で見る化学</h2><p>ゲームに登場する物質と、その用途。</p>
+      <div id="home-photo-grid"></div>
+      <button id="more-home-photos" type="button">写真をもっと見る</button>
+      <details id="home-photo-status"><summary>探している実物写真</summary><p>次の項目は用途や関連資料の写真を掲載しています。物質名と再利用条件を確認できる試料写真を探しています。</p><ul><li><b>サリチルアルデヒド</b>の実物試料。現在は関連するトンカ豆の写真です。</li><li><b>テレフタルアルデヒド</b>の実物試料。現在は関連する研究用の膜の写真です。</li><li><b>PSS</b>（ポリスチレンスルホン酸塩）そのものの粉末・試料。現在の写真は浄水ポットです。</li><li><b>ε-カプロラクタム</b>の実物試料。現在は関連製品のナイロン製ロープです。</li></ul></details>
+    </section>
+    </dialog>
+    <footer class="home-footer"><span>高校化学デュエルAP · Ver.4.0</span><p class="title-credits">制作：<span translate="no">Nekeme&amp;makomago</span><br>企画原案：<span translate="no">Chikusonn</span></p></footer>
+  </div>
+
+</div>
+<div id="app">
+  <div id="match-totals" hidden></div><main id="board" class="players-2" aria-label="対面式の有機化学カードゲーム盤面">
+    <div class="table-zone north-zone" id="north-zone" aria-label="北：2P"></div>
+    <div class="side-zone west-zone" id="west-zone" aria-label="西：4P"></div>
+    <div id="middle-zone" aria-label="共通ステータス">
+      <div class="middle-content">
+        <div class="middle-brand"><span class="middle-benzene" aria-hidden="true">⌬</span><span>ベンゼン環中心<br><b>高校化学デュエルAP Ver.4.0</b></span></div>
+        <div class="middle-status"><span id="round-display" class="round-display">ラウンド制</span><strong id="turn-display">対戦を設定してください</strong><span>山札 <b id="deck-count">—</b> <span id="deck-total">/ —枚</span></span><div id="target-hint">官能基は自分の環のみ<br><span class="attack">橙枠は相手への妨害</span></div></div>
+        <div class="middle-actions"><button type="button" class="mid-btn" id="guide-btn">反応図鑑</button><button type="button" class="mid-btn" id="settings-btn">新しく対戦</button><button type="button" class="mid-btn" id="match-save" hidden>対戦を一時保存</button><button type="button" class="mid-btn finish" id="finish-btn" disabled>途中終了</button></div>
+      </div>
+    </div>
+    <div class="side-zone east-zone" id="east-zone" aria-label="東：3P"></div>
+    <div class="table-zone south-zone" id="south-zone" aria-label="南：1P"></div>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="interference-cutin" aria-hidden="true"><img alt="" data-src="./media/b1a37eba49afc50f.png"><div id="interference-route" hidden><div class="interference-route-line"><span id="interference-from" aria-label="妨害側"></span><span class="interference-arrow">→</span><span id="interference-to" aria-label="対象側"></span></div><div id="interference-target"></div></div></div>
+
+
+
+<div id="setup-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="setup-title">
+  <div class="dialog">
+    <div><div class="setup-heading">GAME SETUP · Ver.4.0</div><h2 id="setup-title">対戦の設定</h2><label>言語設定 / Language <select id="lobby-language" translate="no"></select></label><div class="friend-lobby-nav"><button type="button" class="neutral" data-audio-open>音量設定</button><button type="button" class="neutral" id="setup-add">フレンド追加</button><button type="button" class="neutral" id="setup-match">オンライン＆フレンド対戦</button><button type="button" class="neutral" id="random-find">ランダムマッチ</button></div></div>
+    <div><div class="section-title">初めてプレイする方へ</div><div class="help-launch" style="grid-template-columns:1fr"><button id="learn-basic-open" type="button" aria-haspopup="dialog"><span class="help-icon" aria-hidden="true">⌬</span><span><b>遊び方・化学カード図鑑</b><small>まずはターンの進め方を確認。図鑑ではカードの効果や化合物の作り方を調べられます。</small></span></button></div></div>
+    <div><div class="section-title">プレイモード</div><div class="choice-grid">
+      <button class="choice selected" type="button" data-mode="human"><b>端末1台で対戦</b><span>2〜4人で交代して操作</span></button>
+      <button class="choice" type="button" data-mode="npc"><b>NPCと対戦</b><span>NPCを1〜3人参加させる</span></button>
+    </div></div>
+    <dialog id="local-mode-settings" aria-labelledby="local-mode-title">
+      <header><h2 id="local-mode-title"></h2><button type="button" class="neutral" id="local-mode-close">戻る</button></header>
+    <div><div class="section-title">合計プレイヤー人数</div><div class="seg-row" id="count-options"></div></div>
+    <div id="npc-chooser" style="display:none"><div class="section-title">NPCの人数（残りは人間）</div><div class="seg-row" id="npc-options"></div><label><input type="checkbox" id="npc-random-draft"> 全員のデッキ系統をランダムに決める</label></div>
+    <div><div class="section-title">対戦の長さ（全員が同じ回数だけ行動）</div><div class="seg-row" id="round-options"></div></div>
+    <p id="draft-setup-help" class="fineprint" hidden>Ver.4.0　8系統から3つを選択。各30枚＋共通妨害10枚で1人100枚。</p>
+    <p id="standard-deck-help" class="fineprint">Ver.4.0　8系統から3つを選択。各30枚＋共通妨害10枚で1人100枚。</p>
+    <div class="dialog-footer"><button type="button" id="resume-npc" class="neutral" hidden>保存したNPC対戦を再開</button><button id="start-btn" type="button" class="big-primary">この設定でスタート</button></div>
+    </dialog>
+    <div class="dialog-footer audio-setup-footer"><button id="setup-cancel" type="button" class="neutral" style="display:none">キャンセル</button><button id="resume-local" class="neutral" hidden>保存した対面対戦を再開</button></div>
+  </div>
+</div>
+
+
+<div id="learn-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="learn-title">
+ <div class="dialog learn-dialog">
+  <div class="learn-head"><div><div class="setup-heading">BEGINNER GUIDE · Ver.4.0</div><h2 id="learn-title">遊び方・基本ルール</h2></div><button id="learn-close" class="neutral" type="button">閉じる ×</button></div>
+  <div class="learn-nav"><button type="button" id="learn-basic-tab" class="seg-btn" aria-pressed="true">01 基本ルール</button><button type="button" id="learn-cards-tab" class="seg-btn" aria-pressed="false">02 カード図鑑</button><button type="button" id="learn-routes-tab" class="seg-btn" aria-pressed="false">03 反応経路</button><button type="button" id="learn-products-tab" class="seg-btn" aria-pressed="false">04 構造・用途</button></div>
+  <div class="learn-scroll" id="learn-scroll" tabindex="0" aria-label="初心者ガイド本文">
+   <article class="learn-page" id="learn-basic-page"></article><article class="learn-page" id="learn-cards-page" hidden></article><article class="learn-page" id="learn-routes-page" hidden></article><article class="learn-page" id="learn-products-page" hidden></article>
+  </div>
+  <div class="learn-footer"><button class="neutral" id="learn-back" type="button">対戦設定に戻る</button><button class="big-primary" id="learn-next" type="button">カード・反応へ →</button></div>
+ </div>
+</div>
+
+<div id="handoff-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="handoff-title">
+  <div class="dialog" style="max-width:420px;text-align:center;align-items:center">
+    <div class="setup-heading">NEXT PLAYER</div><h2 id="handoff-title" class="handoff-name">次のプレイヤー</h2>
+    <div class="handoff-tip">前の人の手札は隠れました。<br>ターン開始のドローは済んでいます。<br>手札を選び、ベンゼン環をタップ！</div>
+    <button type="button" id="handoff-continue" class="big-primary" style="width:100%">自分のターンを始める</button>
+  </div>
+</div>
+
+<div id="target-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="target-title">
+  <div class="dialog target-dialog"><div><div class="setup-heading">SELECT TARGET</div><h2 id="target-title">対象の化合物を選択</h2><p id="target-desc"></p></div><div class="targets-grid" id="target-grid"></div><div class="dialog-footer"><button type="button" class="neutral" id="target-cancel">キャンセル</button></div></div>
+</div>
+
+<div id="guide-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="guide-title">
+  <div class="dialog guide-dialog">
+    <div class="guide-heading"><div><div class="setup-heading">AROMATIC REACTIONS</div><h2 id="guide-title">芳香族化学の反応図鑑</h2><p>カード名のほか、材料や作りたい化合物からも探せます。</p></div><div class="guide-side"><span id="guide-count">20項目</span><button type="button" id="guide-close" class="neutral">閉じる</button></div></div>
+    <div id="guide-list" class="guide-list"></div>
+  </div>
+</div>
+
+<div id="result-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="result-title">
+ <div class="dialog"><div class="r28-head"><div><div class="setup-heading">MATCH RESULT</div><h2 id="result-title" class="result-heading">結果発表</h2><p id="result-reason"></p></div><span class="r28-emblem" aria-hidden="true">⌬</span></div>
+ <p id="r28-hint" class="r28-hint"><b>長押し・クリック</b>でプレイヤー別の詳細を表示</p>
+ <div class="results" id="result-scores"></div>
+ <div id="r28-detail-head" class="r28-detail-head" hidden><h3 id="r28-detail-title">詳細</h3><button type="button" id="r28-back">← 順位へ戻る</button></div><div id="r28-detail" class="r28-detail" hidden></div>
+ <div id="rematch-info" class="r28-rematch" hidden><p id="rematch-status" role="status" aria-live="polite"></p><div id="rematch-seats" aria-label="再戦準備状況"></div></div><div class="r28-foot"><button type="button" id="replay-btn" class="big-primary">もう一度プレイ</button><button type="button" id="rematch-exit" class="neutral" hidden>オンライン対戦を終了</button></div></div>
+</div>
+<div id="completion-video-cutin" aria-hidden="true"><video id="completion-video" muted playsinline preload="none" disablepictureinpicture disableremoteplayback src="./media/e74c005e57d63386.mp4"></video></div>
+<div id="add-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="add-title"><div class="dialog"><h2 id="add-title">フレンド追加</h2><section id="friends-panel"><label>ニックネーム <input id="profile-name" maxlength="20" autocomplete="off"></label> <button type="button" class="neutral" id="profile-save">保存</button><div id="friend-actions" hidden><p>自分のフレンドID <code id="profile-id" translate="no"></code> <button id="copy-friend-id" type="button" class="neutral">IDをコピー</button></p><label>友達のID <input id="friend-id" maxlength="14" autocomplete="off"></label> <button id="friend-add" class="neutral">フレンド申請</button><p></p><div id="friend-requests"></div></div></section><p role="status" id="friend-status"></p><button id="add-back" class="neutral">戻る</button></div></div><div id="online-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="online-title"><div class="dialog"><div class="setup-heading">ONLINE BATTLE</div><h2 id="online-title">オンライン＆フレンド対戦</h2><div class="net-row" id="match-entry-switch" role="group" aria-label="対戦の種類"><button type="button" class="seg-btn" data-match-entry="room">オンライン対戦</button><button type="button" class="seg-btn" data-match-entry="friend">フレンド対戦</button></div><section id="random-options"><p>1対1・16ラウンド。手番中に2分間ゲーム操作がないと負けになります。</p></section><section id="friend-matches"><h3 tabindex="-1" id="friend-match-heading">フレンド対戦</h3><div id="friend-list"></div></section><p id="ordinary-room-help">ホストは部屋を作成し、6桁のコードまたはQRコードを友達に共有してください。</p><section id="online-options"><label>オンライン対戦人数（ホストを含む）</label><div class="net-row" id="online-count-options" role="group" aria-label="オンライン対戦人数"><button type="button" class="seg-btn" data-online-count="2">2人</button><button type="button" class="seg-btn" data-online-count="3">3人</button><button type="button" class="seg-btn" data-online-count="4">4人</button></div><label for="online-rounds">対戦の長さ（各プレイヤーのターン数）</label><select id="online-rounds"><option value="8">8ラウンド</option><option value="16">16ラウンド</option><option value="24">24ラウンド</option><option value="0">エンドレス</option></select><p id="online-config-summary"></p></section><button id="resume-room" class="neutral" hidden>保存したルーム対戦を再開</button><button id="online-create" class="big-primary">部屋を作成</button><section id="guest-controls"><label for="room-entry">6桁のルームコード</label><div class="net-row"><input id="room-entry" inputmode="numeric" maxlength="6" autocomplete="off" placeholder="000000" style="min-width:6em;padding:8px;font-size:18px"><button id="online-join" class="neutral">参加する</button></div></section><section id="host-controls" hidden><section id="invite-material"><label>ルームコード</label><strong id="room-display" style="font: bold 2rem monospace;letter-spacing:.12em"></strong><button id="room-copy" class="neutral">コードをコピー</button><canvas id="room-qr" aria-label="この部屋に参加するQRコード" role="img" style="width:148px;height:148px;image-rendering:pixelated"></canvas></section><p id="peer-list" aria-live="polite"></p></section><p id="online-status" role="status" aria-live="polite"></p><div class="net-row"><button id="online-start" class="big-primary" hidden>対戦開始</button><button id="online-close" class="neutral">戻る</button></div></div></div><div class="overlay" id="random-result" role="dialog"><div class="dialog"><h2 id="random-verdict"></h2><p id="random-reason"></p><button id="random-back" class="neutral">戻る</button></div></div><div id="online-badge" hidden></div>
+
+
+
+
+<link rel="stylesheet" href="./assets/draft-v4.css"><script src="./assets/AP_Ver4_config.js"></script>
+<script src="./assets/draft-rules.js"></script>
+<script src="./assets/draft-ui.js"></script>
+<script src="./assets/reaction-reader.js"></script>
+<script src="./assets/game.js"></script>
+<script src="./assets/guide.js"></script>
+<script src="./assets/languages.js"></script>
+
+<style id="compact-sixteen-and-battle-fit">
+/* Only catalog indexes and battle controls. Existing media, scoring, and networking are untouched. */
+#learn-modal :is(#learn-cards-page,#learn-products-page) .lc-grid,#v3-content .lc-battle-compact .lc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;align-items:stretch}
+#learn-modal :is(#learn-cards-page,#learn-products-page) .lc-card,#v3-content .lc-battle-compact .lc-card{padding:0;overflow:hidden;border-top-width:3px;min-width:0}
+#learn-modal :is(#learn-cards-page,#learn-products-page) .lc-card-press,#v3-content .lc-battle-compact .lc-card-press{width:100%;height:100%;display:grid;grid-template-rows:auto minmax(1.6em,auto) 50px auto;gap:2px;text-align:left;background:transparent;color:#eef8ff;border:0;padding:5px;cursor:pointer;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;min-width:0;line-height:1.2}
+#learn-modal #learn-cards-page .lc-card-press,#v3-content .lc-battle-compact .lc-card-press:has(.lc-mini-points){grid-template-rows:auto minmax(1.6em,auto) 50px auto auto}
+#learn-modal :is(#learn-cards-page,#learn-products-page) .lc-card-press:hover,#v3-content .lc-battle-compact .lc-card-press:hover{background:#214258}
+:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-mini-head{display:flex;justify-content:space-between;align-items:center;gap:3px;color:#b8cadb;font-size:9px;line-height:1.2;min-width:0}
+:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-tag{padding:2px 4px;font-size:9px}
+:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-mini-name{font-size:12px;line-height:1.2;overflow-wrap:anywhere;align-self:center}
+:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-mini-structure{display:flex;flex-direction:column;justify-content:center;align-items:center;background:#f7fbff;border-radius:5px;padding:2px;color:#17364b;min-width:0;overflow:hidden;text-align:center}
+:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-mini-structure svg{width:100%;height:100%;min-height:0;max-height:48px;flex:1;display:block}
+:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-mini-structure small{font-size:8px;line-height:1.1;overflow-wrap:anywhere}
+:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-mini-points{font-size:9px;color:#c3dbe9;line-height:1.2;overflow-wrap:anywhere}
+:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-mini-hint{font-size:9px;color:#9aece1;text-align:center;background:#1e4052;border-radius:3px;padding:2px;line-height:1.2}
+:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-mini-formula{font-size:10px;overflow-wrap:anywhere;line-height:1.2;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#learn-modal :is(#learn-cards-page,#learn-products-page) .learn-hero{padding:5px 9px;margin:0}
+#learn-modal :is(#learn-cards-page,#learn-products-page) .learn-hero h3{font-size:14px;margin:1px 0}#learn-modal :is(#learn-cards-page,#learn-products-page) .learn-hero p{font-size:11px;line-height:1.3}
+#learn-modal #learn-products-page .lc-warning{display:none}
+:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-card-toolbar{position:sticky;top:0;z-index:4;display:flex;align-items:center;gap:5px;background:#10263b;border:1px solid #42627b;border-radius:8px;padding:4px 6px;margin-bottom:6px;flex-wrap:wrap}
+:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-controls{position:static;flex:1;min-width:0;border:0;background:none;padding:0;gap:4px}
+:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-controls input,:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-controls select{min-width:80px;padding:5px;font-size:11px}
+:is(#learn-cards-page,#learn-products-page,.lc-battle-compact) .lc-pagebar{display:flex;align-items:center;flex:none;gap:5px;padding:0;color:#d3e9ef;font-size:11px}
+#v3-content .lc-battle-compact .lc-pagebar button,:is(#learn-cards-page,#learn-products-page) .lc-pagebar button{padding:5px 7px;font-size:11px;min-height:28px}
+#v3-content .lc-battle-compact .lc-card[data-kind="product"]{border-top:3px solid #69d6fa}
+#lc-material-dialog .lc-battle-recipe-detail .recipe-card{color:#18384b;background:#f7fbff;padding:10px}
+#lc-material-dialog .lc-battle-recipe-detail .recipe-card p{color:#345c73}
+@media(max-height:650px){#learn-modal :is(#learn-cards-page,#learn-products-page) .learn-hero{display:none}}
+@media(max-width:620px){#learn-modal :is(#learn-cards-page,#learn-products-page) .lc-grid,#v3-content .lc-battle-compact .lc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Reserve the actual rows for every visible central button (4 local / 5 online). */
+body:is(.online,:not(.online)) #board:is(.players-2,.players-3,.players-4) #middle-zone .middle-actions{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-template-rows:auto!important;grid-auto-flow:row!important;grid-auto-rows:auto!important;min-height:0!important;height:auto!important;max-width:none!important;width:100%!important;gap:3px!important;align-items:stretch!important;align-content:center!important}
+body.online #board:is(.players-2,.players-3,.players-4) #middle-zone .middle-actions:has(>#chem-stamp-open:not([hidden])){grid-template-columns:repeat(5,minmax(0,1fr))!important}
+body:is(.online,:not(.online)) #board:is(.players-2,.players-3,.players-4) #middle-zone .middle-actions>button{height:auto!important;min-height:32px!important;min-width:0!important;width:100%!important;margin:0!important;padding:3px 2px!important;font-size:clamp(10px,1.1vw,14px)!important;line-height:1.15!important;white-space:normal!important;overflow-wrap:anywhere;text-align:center;align-self:stretch!important}
+#board #middle-zone .middle-actions>button[hidden]{display:none!important}
+body:not(.online) #board:is(.players-3,.players-4){--middle-h:92px}
+body:not(.online) #board:is(.players-3,.players-4) #middle-zone .middle-content{display:grid!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr) auto!important;gap:3px!important;padding:3px 4px!important;align-items:center!important}
+body:not(.online) #board:is(.players-3,.players-4) #middle-zone .middle-status{min-width:0;min-height:0;gap:2px!important}
+body:is(.online,:not(.online)) #board.players-2 #middle-zone .middle-content{grid-template-rows:minmax(0,1fr) auto!important}
+body.online #board:is(.players-2,.players-3,.players-4) #middle-zone .middle-content{grid-template-rows:minmax(0,1fr)!important;align-items:center!important}
+body.online #board.players-2 #middle-zone .middle-content{grid-template-rows:minmax(0,1fr)!important}
+@media(max-width:699px){body.online #board:is(.players-2,.players-3,.players-4) #middle-zone .middle-content{grid-template-rows:minmax(0,1fr) auto!important}}
+@media(max-width:480px){
+ body:is(.online,:not(.online)) #board:is(.players-2,.players-3,.players-4) #middle-zone .middle-actions{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ body.online #board:is(.players-2,.players-3,.players-4) #middle-zone .middle-actions:has(>#chem-stamp-open:not([hidden])){grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ body.online #board:is(.players-2,.players-3,.players-4){grid-template-rows:minmax(0,43fr) 130px minmax(0,44fr)!important}
+ body:not(.online) #board:is(.players-3,.players-4) #middle-zone .middle-actions>button{font-size:10px!important;min-height:34px!important}
+}
+/* Fit seat action text without clipping while keeping the existing row dimensions. */
+#board:is(.players-2,.players-3,.players-4) .seat-actions>button{min-width:0;min-height:0;max-width:100%;padding:1px 2px!important;white-space:normal!important;overflow-wrap:anywhere;line-height:1.1!important;font-size:clamp(9px,1vw,13px)!important;text-overflow:clip}
+@media(max-width:530px){#board:is(.players-2,.players-3,.players-4) .seat-actions>button{font-size:9px!important}}
+</style>
+
+<link rel="stylesheet" href="./assets/light.css">
+<link rel="stylesheet" href="./assets/pop-ui.css?v=1">
+<link rel="stylesheet" href="./assets/pop-panels.css?v=1">
+<script src="./assets/specimens.js"></script>
+<script src="./assets/home-guide.js"></script>
+<link rel="stylesheet" href="./assets/lobby-pages.css">
+<script src="./assets/lobby-pages.js"></script>
+<script>
+try {
+  const css = localStorage.getItem('chemDuel.customCSS');
+  if (css) {
+    const style = document.createElement('style');
+    style.textContent = css;
+    document.body.append(style);
+  }
+} catch {}
+</script>
+</body>
+</html>
+<!--
+Last phase BGM: シャイニングスター / 魔王魂（ユーザー提供音源）
+ver3.0 β4: 人数別固定枚数の山札に変更。
+元のゲームに基づく個人利用向け改造版です。商用利用等は元の作者の方針に従ってください。
+-->

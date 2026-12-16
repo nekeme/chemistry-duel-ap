@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nekeme.github.io/chemistry-duel-ap/sitemap.xml
