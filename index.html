@@ -5,6 +5,17 @@
 <meta name="google-site-verification" content="qL665Hhj4ycoKvF9PG4Yx9t7mPe27_LpZlIrlmewFg8" />
 <meta name="google-site-verification" content="CNKzJ9-4nERzVBrMk-gWoMl9pxQzbdMkz-ksToL3U0k" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<meta name="theme-color" content="#142d51">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="化学デュエルAP">
+<script>
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+ window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js', {scope:'./',updateViaCache:'none'}).catch(console.warn));
+}
+</script>
 <title>高校化学デュエルAP｜ブラウザで遊べる化学カードゲーム</title>
 <meta name="description" content="高校化学デュエルAPは、ベンゼン環に官能基を付け、化学反応で高分子を作って得点を競うブラウザゲーム。NPC戦、同じ端末での対面対戦、フレンドとのオンライン対戦が遊べます。">
 <link rel="canonical" href="https://nekeme.github.io/chemistry-duel-ap/">
