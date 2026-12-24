@@ -9095,9 +9095,9 @@ body .overlay:where(:not(#title-modal)) {
   color: var(--pop-ink, #172d4e);
 }
 body #setup-modal {
-  background: #8598f6 url("./assets/lobby-background.webp") center / contain no-repeat;
+  background: #8598f6 url("./assets/lobby-background.webp") center / 100% 100% no-repeat;
 }
-@media (max-width: 600px) and (orientation: portrait) {
+@media (orientation: portrait) {
   body #setup-modal {
     background-image: url("./assets/lobby-background-portrait.webp");
   }
