@@ -10017,8 +10017,16 @@ body.ap-tutorial #board.players-2 #middle-zone .middle-status .round-display{gri
 /* Placement only; existing palette, background, card art and controls are unchanged. */
 [hidden].ap41-hidden,.ap41-hidden,#title-modal .home-bar nav[hidden],#title-modal #language-bar[hidden],#title-modal .pop-play-modes[hidden],#setup-modal [hidden],#board #ap41-mission[hidden]{display:none!important}
 .ap41-home-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-body.pop-theme #title-modal .ap41-home-actions :is(:is(#title-start,#title-versus),#title-versus){min-width:0;width:auto;flex:1 1 150px;max-width:240px;min-height:56px;font-size:18px;padding:12px 20px}
-@media(max-height:500px){body.pop-theme #title-modal .ap41-home-actions :is(:is(#title-start,#title-versus),#title-versus){min-height:38px;font-size:15px;padding:6px 12px}}
+body.pop-theme #title-modal .ap41-home-actions :is(#title-start,#title-versus){
+  min-width:0;width:auto;flex:1 1 128px;max-width:240px;
+  min-height:clamp(68px,min(16dvh,23vw),120px);font-size:clamp(18px,2vw,24px);padding:12px;
+}
+@media(max-width:760px){.ap41-home-actions{justify-content:center}}
+@media(max-height:500px){
+  body.pop-theme #title-modal .ap41-home-actions :is(#title-start,#title-versus){
+    flex-basis:108px;min-height:clamp(46px,16dvh,80px);font-size:16px;padding:6px 8px;
+  }
+}
 body #setup-modal .ap41-subdialog{width:min(35rem,94vw);max-height:92dvh;box-sizing:border-box;overflow:auto;border:2px solid #172d4e;border-radius:16px;background:white;color:#172d4e;padding:clamp(12px,2vw,22px)}
 .ap41-subdialog[open]{display:grid;gap:10px}.ap41-subdialog::backdrop{background:rgb(23 45 78 / 48%)}.ap41-subdialog header{display:flex;align-items:center;justify-content:space-between;gap:8px}.ap41-subdialog h2{margin:0}
 #setup-modal[data-ap-route="practice"] .choice-grid:has([data-mode="npc"]){grid-template-columns:1fr}
