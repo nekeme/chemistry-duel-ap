@@ -10027,6 +10027,46 @@ body.pop-theme #title-modal .ap41-home-actions :is(#title-start,#title-versus){
     flex-basis:108px;min-height:clamp(46px,16dvh,80px);font-size:16px;padding:6px 8px;
   }
 }
+@media (max-width:760px) and (orientation:portrait){
+  body.pop-theme #title-modal::before{min-width:0;min-height:0}
+  body.pop-theme #title-modal::after{left:-176px;bottom:-16px}
+  body.pop-theme .home-hero{grid-template-columns:minmax(0,1fr);gap:16px;padding-block:8px}
+  .ap41-home-actions{flex-wrap:nowrap;align-items:stretch}
+  body.pop-theme #title-modal .ap41-home-actions :is(#title-start,#title-versus){
+    flex:1 1 0;min-height:0;max-width:min(180px,20dvh);aspect-ratio:3/4;
+    font-size:clamp(16px,2.4dvh,22px);padding:6px 4px;
+  }
+  /* Keep the original card artwork in the space below both portrait buttons. */
+  body.pop-theme .home-cover.pop-card-stage{width:min(26dvh,260px);height:min(21dvh,210px);margin:0;container-type:inline-size}
+  #title-modal .pop-orbit{max-height:96%}
+  #title-modal .pop-logo-card{grid-template-rows:auto minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr);padding:4% 3%}
+  #title-modal .pop-logo-card img{height:100%}
+  #title-modal .pop-card-label,#title-modal .pop-card-caption{font-size:3.15cqw;padding:1cqw 0}
+  #title-modal .pop-stage-sticker{font-size:3.75cqw;padding:2cqw 4cqw}
+  #title-modal .pop-card{padding:4cqw}
+  #title-modal .pop-card>span{font-size:5cqw}
+  #title-modal .pop-card strong{font-size:19cqw}
+  #title-modal .pop-card small{font-size:3cqw}
+  #title-modal .pop-spark-one{font-size:14cqw}
+  #title-modal .pop-spark-two{font-size:11cqw}
+  @media (max-height:810px){
+    body.pop-theme .home-bar,body.pop-theme .home-footer{padding-block:6px}
+    body.pop-theme .home-intro>p:not(.game-meta):not(.pop-eyebrow){margin-block:5px 10px}
+    body.pop-theme .game-meta{margin-bottom:6px;padding-block:4px}
+  }
+  @media (max-width:360px){
+    body.pop-theme .home-footer{gap:4px}
+    body.pop-theme #title-modal .title-credits{font-size:10px;line-height:1.35}
+  }
+  @media (max-height:565px){
+    body.pop-theme .home-shell{padding-inline:10px}
+    body.pop-theme .home-bar,body.pop-theme .home-footer{padding-block:3px}
+    body.pop-theme .home-intro>p:not(.game-meta):not(.pop-eyebrow){margin-block:3px 6px;font-size:14px}
+    body.pop-theme .home-hero{gap:12px}
+    body.pop-theme .game-meta{margin-bottom:3px;padding-block:2px}
+    body.pop-theme .home-cover.pop-card-stage{width:24dvh;height:19dvh}
+  }
+}
 body #setup-modal .ap41-subdialog{width:min(35rem,94vw);max-height:92dvh;box-sizing:border-box;overflow:auto;border:2px solid #172d4e;border-radius:16px;background:white;color:#172d4e;padding:clamp(12px,2vw,22px)}
 .ap41-subdialog[open]{display:grid;gap:10px}.ap41-subdialog::backdrop{background:rgb(23 45 78 / 48%)}.ap41-subdialog header{display:flex;align-items:center;justify-content:space-between;gap:8px}.ap41-subdialog h2{margin:0}
 #setup-modal[data-ap-route="practice"] .choice-grid:has([data-mode="npc"]){grid-template-columns:1fr}
