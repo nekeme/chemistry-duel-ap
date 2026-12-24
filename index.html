@@ -10224,6 +10224,22 @@ body #setup-modal .ap41-subdialog {
   #setup-modal .ap41-subdialog[open],#setup-modal .ap41-subdialog .choice-grid {gap:8px}
   #setup-modal .ap41-subdialog .choice-grid :is(button,select) {min-height:44px;padding-block:6px}
 }
+/* Only the blue battle choices in the practice and versus lobbies. */
+body #setup-modal[data-ap-route="versus"] > .dialog > div > .choice-grid > .choice {
+  min-height:min(112px,24dvh);
+}
+@media (min-height:310px) {
+  body #setup-modal > .dialog > div > .choice-grid > .choice[data-mode="npc"] {
+    min-height:clamp(64px,calc(100dvh - 284px),112px);
+  }
+  body #setup-modal > .dialog > div > .choice-grid > .choice {
+    padding:6px clamp(10px,3.5vw,16px);
+  }
+  body #setup-modal > .dialog > div > .choice-grid > .choice b {
+    font-size:clamp(1.125rem,3dvh,1.25rem);
+    margin-bottom:6px;
+  }
+}
 #setup-modal[data-ap-route="practice"] .choice-grid:has([data-mode="npc"]){grid-template-columns:1fr}
 @media (max-width:455px) and (orientation:portrait) {
   #setup-modal[data-ap-route="versus"] > .dialog > div > .choice-grid { grid-template-columns:1fr; }
